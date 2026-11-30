@@ -1,6 +1,7 @@
 ## Our works
 
 - [SynShapes](https://github.com/vision-cidis/SynShapes), ***paper accepted by VISAPP 2026***
+- [AVNet](https://cod-espol.github.io/AVNet/), ***paper accepted by the 21st International Conference on Computer Vision Theory and Applications (VISAPP 2026), published in Volume 2***
 - [SWNet](https://github.com/hvelesaca/SWNet/), ***paper accepted by the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops 2026***
 - [Camo-M3FD](https://cod-espol.github.io/Camo-M3FD/), ***paper accepted by the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops 2026***
 - [CARLA-Haze](https://leoxthomas.github.io/CARLA-Haze/), ***paper accepted by the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops 2026***
