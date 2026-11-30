@@ -1,6 +1,9 @@
 ## Our works
 
 - [SynShapes](https://github.com/vision-cidis/SynShapes), ***paper accepted by VISAPP 2026***
+- [SWNet](https://github.com/hvelesaca/SWNet/), ***paper accepted by the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops 2026***
+- [Camo-M3FD](https://cod-espol.github.io/Camo-M3FD/), ***paper accepted by the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops 2026***
+- [CARLA-Haze](https://leoxthomas.github.io/CARLA-Haze/), ***paper accepted by the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops 2026***
 - [CIDIS-dataset](https://github.com/vision-cidis/CIDIS-dataset), ***paper accepted by the International Conference on Innovations in Computational Intelligence and Computer Vision 2024***
 - [ThermalDatasets](https://github.com/rafariva/ThermalDatasets), ***paper accepted by the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2024***
 - [human-height-estimation](https://github.com/vision-cidis/human-height-estimation), ***paper accepted by the IEEE 13th International Conference on Pattern Recognition Systems (ICPRS) 2023***
